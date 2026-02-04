@@ -22,7 +22,7 @@ const Header = () => {
           {/* Logo */}
           <a className="flex items-center gap-3">
             <div className="leading-tight">
-              <div className="font-semibold text-gray-900">GAAP</div>
+              <div className="font-semibold text-gray-900">Operations</div>
               <div className="text-xs font-semibold text-blue-600">.BOT</div>
             </div>
           </a>

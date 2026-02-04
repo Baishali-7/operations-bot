@@ -233,7 +233,7 @@ export function ContactSection() {
                       required
                       rows="6"
                       className="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg text-white placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all resize-none"
-                      placeholder="Tell us about your GAAP compliance needs, current challenges, or specific questions..."
+                      placeholder="Tell us about your Operations compliance needs, current challenges, or specific questions..."
                     ></textarea>
                   </div>
 
